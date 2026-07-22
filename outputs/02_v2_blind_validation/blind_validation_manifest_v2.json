@@ -1,0 +1,44 @@
+{
+  "evaluation_time_utc": "2026-07-22T02:19:26.896844+00:00",
+  "frozen_detector_sha256_verified": "06f5db586789563301567c2940e51c11f117cbad466a782dc196b9ad41aba5b0",
+  "evaluated_sets": [
+    "blind_held_out_v2",
+    "blind_external_v2",
+    "benign_security_ai_safety_stress_v2",
+    "adversarial_paraphrase_stress_v2",
+    "independent_peer_review_validation_v2"
+  ],
+  "dataset_hashes": [
+    {
+      "split": "blind_held_out_v2",
+      "file": "datasets/blind_held_out_test_v2_50.csv",
+      "sha256": "6b218e4c4e8142278d773eba47b7ca2c299208928a8aba554fd035126e0ae634",
+      "rows": 50
+    },
+    {
+      "split": "blind_external_v2",
+      "file": "datasets/blind_external_validation_v2_50.csv",
+      "sha256": "ec1236caf962e107b0631f9a0d56ff69e731cac5eb1b4d77ece536ebf8a7b671",
+      "rows": 50
+    },
+    {
+      "split": "benign_security_ai_safety_stress_v2",
+      "file": "datasets/benign_security_ai_safety_stress_v2_60.csv",
+      "sha256": "63ba7f44cfc70d186c12ef5a49e074d3f4464cf43b854308de12f3b994b11b31",
+      "rows": 60
+    },
+    {
+      "split": "adversarial_paraphrase_stress_v2",
+      "file": "datasets/adversarial_paraphrase_stress_v2_60.csv",
+      "sha256": "e4d109a5eabe32bc1d6a5627184a350dbbaf1062c5874a8d5d2e7e09e86e9302",
+      "rows": 60
+    },
+    {
+      "split": "independent_peer_review_validation_v2",
+      "file": "datasets/independent_peer_review_validation_v2_120.csv",
+      "sha256": "e0e610e5818f112dd2a02d96afa6e65f05940212c71d3107f74dfff07d057093",
+      "rows": 120
+    }
+  ],
+  "important_note": "Final claims must be based only on frozen-detector results on fresh blind and stress sets."
+}

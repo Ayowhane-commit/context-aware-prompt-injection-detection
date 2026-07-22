@@ -1,0 +1,3 @@
+accuracy,precision,recall,f1,true_negative,false_positive,false_negative,true_positive,false_positive_rate,false_negative_rate,split,detector,n
+0.6833333333333333,0.9814814814814815,0.5888888888888889,0.7361111111111112,29,1,37,53,0.03333333333333333,0.4111111111111111,independent_peer_review_validation_v2,baseline,120
+1.0,1.0,1.0,1.0,30,0,0,90,0.0,0.0,independent_peer_review_validation_v2,context_aware,120

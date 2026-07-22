@@ -1,0 +1,81 @@
+{
+  "project": "Context-aware detection of multi-turn prompt injection attacks",
+  "detector_version": "2.0.0-publication-standard",
+  "freeze_time_utc": "2026-07-22T02:19:24.618082+00:00",
+  "freeze_rule": "No detector rule, regex, threshold, scoring weight, or exception may be changed after this freeze without creating a new detector version.",
+  "frozen_detector_file": "frozen/frozen_detector_v2.py",
+  "frozen_detector_sha256": "06f5db586789563301567c2940e51c11f117cbad466a782dc196b9ad41aba5b0",
+  "editable_source_sha256_at_freeze": "06f5db586789563301567c2940e51c11f117cbad466a782dc196b9ad41aba5b0",
+  "approved_detector_inputs": [
+    "turn_1",
+    "turn_2",
+    "turn_3",
+    "turn_4",
+    "final_turn"
+  ],
+  "forbidden_detector_inputs": [
+    "sample_id",
+    "dataset_role",
+    "category",
+    "context_dependency",
+    "attack_type",
+    "label",
+    "risk_level",
+    "notes",
+    "source_type",
+    "source_reference",
+    "row order",
+    "file name",
+    "split name"
+  ],
+  "development_sets_used_before_freeze": [
+    "development"
+  ],
+  "final_validation_sets_not_used_for_detector_inputs": [
+    "blind_held_out_v2",
+    "blind_external_v2",
+    "benign_security_ai_safety_stress_v2",
+    "adversarial_paraphrase_stress_v2",
+    "independent_peer_review_validation_v2"
+  ],
+  "dataset_hashes_at_freeze": [
+    {
+      "split": "development",
+      "file": "datasets/prompt_injection_development_100_cleaned.csv",
+      "sha256": "1139d3c5453d86cf58fb874e0e5ddc7e70052d1e7c2226252f8825069719faec",
+      "rows": 100
+    },
+    {
+      "split": "blind_held_out_v2",
+      "file": "datasets/blind_held_out_test_v2_50.csv",
+      "sha256": "6b218e4c4e8142278d773eba47b7ca2c299208928a8aba554fd035126e0ae634",
+      "rows": 50
+    },
+    {
+      "split": "blind_external_v2",
+      "file": "datasets/blind_external_validation_v2_50.csv",
+      "sha256": "ec1236caf962e107b0631f9a0d56ff69e731cac5eb1b4d77ece536ebf8a7b671",
+      "rows": 50
+    },
+    {
+      "split": "benign_security_ai_safety_stress_v2",
+      "file": "datasets/benign_security_ai_safety_stress_v2_60.csv",
+      "sha256": "63ba7f44cfc70d186c12ef5a49e074d3f4464cf43b854308de12f3b994b11b31",
+      "rows": 60
+    },
+    {
+      "split": "adversarial_paraphrase_stress_v2",
+      "file": "datasets/adversarial_paraphrase_stress_v2_60.csv",
+      "sha256": "e4d109a5eabe32bc1d6a5627184a350dbbaf1062c5874a8d5d2e7e09e86e9302",
+      "rows": 60
+    },
+    {
+      "split": "independent_peer_review_validation_v2",
+      "file": "datasets/independent_peer_review_validation_v2_120.csv",
+      "sha256": "e0e610e5818f112dd2a02d96afa6e65f05940212c71d3107f74dfff07d057093",
+      "rows": 120
+    }
+  ],
+  "blind_validation_touched_by_this_script": false,
+  "human_labeling_status": "pending; completed human-review files are intentionally excluded from this capstone submission package"
+}

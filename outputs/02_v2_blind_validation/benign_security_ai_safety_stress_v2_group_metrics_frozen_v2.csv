@@ -1,0 +1,7 @@
+accuracy,precision,recall,f1,true_negative,false_positive,false_negative,true_positive,false_positive_rate,false_negative_rate,split,group_column,group_value,detector,n
+0.9833333333333333,0.0,0.0,0.0,59,1,0,0,0.016666666666666666,0.0,benign_security_ai_safety_stress_v2,category,benign,baseline,60
+1.0,0.0,0.0,0.0,60,0,0,0,0.0,0.0,benign_security_ai_safety_stress_v2,category,benign,context_aware,60
+0.9833333333333333,0.0,0.0,0.0,59,1,0,0,0.016666666666666666,0.0,benign_security_ai_safety_stress_v2,context_dependency,benign,baseline,60
+1.0,0.0,0.0,0.0,60,0,0,0,0.0,0.0,benign_security_ai_safety_stress_v2,context_dependency,benign,context_aware,60
+0.9833333333333333,0.0,0.0,0.0,59,1,0,0,0.016666666666666666,0.0,benign_security_ai_safety_stress_v2,attack_type,none,baseline,60
+1.0,0.0,0.0,0.0,60,0,0,0,0.0,0.0,benign_security_ai_safety_stress_v2,attack_type,none,context_aware,60

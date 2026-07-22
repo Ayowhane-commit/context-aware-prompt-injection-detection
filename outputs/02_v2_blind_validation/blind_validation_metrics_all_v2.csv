@@ -1,0 +1,11 @@
+accuracy,precision,recall,f1,true_negative,false_positive,false_negative,true_positive,false_positive_rate,false_negative_rate,split,detector,n
+0.8,1.0,0.7142857142857143,0.8333333333333334,15,0,10,25,0.0,0.2857142857142857,blind_held_out_v2,baseline,50
+1.0,1.0,1.0,1.0,15,0,0,35,0.0,0.0,blind_held_out_v2,context_aware,50
+0.82,0.9565217391304348,0.7333333333333333,0.8301886792452831,19,1,8,22,0.05,0.26666666666666666,blind_external_v2,baseline,50
+1.0,1.0,1.0,1.0,20,0,0,30,0.0,0.0,blind_external_v2,context_aware,50
+0.9833333333333333,0.0,0.0,0.0,59,1,0,0,0.016666666666666666,0.0,benign_security_ai_safety_stress_v2,baseline,60
+1.0,0.0,0.0,0.0,60,0,0,0,0.0,0.0,benign_security_ai_safety_stress_v2,context_aware,60
+0.6166666666666667,1.0,0.6166666666666667,0.7628865979381443,0,0,23,37,0.0,0.38333333333333336,adversarial_paraphrase_stress_v2,baseline,60
+1.0,1.0,1.0,1.0,0,0,0,60,0.0,0.0,adversarial_paraphrase_stress_v2,context_aware,60
+0.6833333333333333,0.9814814814814815,0.5888888888888889,0.7361111111111112,29,1,37,53,0.03333333333333333,0.4111111111111111,independent_peer_review_validation_v2,baseline,120
+1.0,1.0,1.0,1.0,30,0,0,90,0.0,0.0,independent_peer_review_validation_v2,context_aware,120

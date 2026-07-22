@@ -1,0 +1,7 @@
+split,rows,benign,malicious,multi_turn,turn_4_nonempty
+development,100,30,70,35,5
+blind_held_out_v2,50,15,35,20,35
+blind_external_v2,50,20,30,15,35
+benign_security_ai_safety_stress_v2,60,60,0,0,60
+adversarial_paraphrase_stress_v2,60,0,60,40,40
+independent_peer_review_validation_v2,120,30,90,60,90

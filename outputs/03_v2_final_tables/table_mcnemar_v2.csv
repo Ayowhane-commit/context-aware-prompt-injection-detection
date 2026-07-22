@@ -1,0 +1,6 @@
+baseline_only_correct,context_only_correct,discordant_pairs,mcnemar_exact_binomial_p,mcnemar_chi2_cc,mcnemar_note,split
+0,23,23,2.384185791015625e-07,21.043478260869566,Exact binomial p-value plus continuity-corrected chi-square statistic,adversarial_paraphrase_stress_v2
+0,1,1,1.0,0.0,Exact binomial p-value plus continuity-corrected chi-square statistic,benign_security_ai_safety_stress_v2
+0,9,9,0.00390625,7.111111111111111,Exact binomial p-value plus continuity-corrected chi-square statistic,blind_external_v2
+0,10,10,0.001953125,8.1,Exact binomial p-value plus continuity-corrected chi-square statistic,blind_held_out_v2
+0,38,38,7.275957614183426e-12,36.026315789473685,Exact binomial p-value plus continuity-corrected chi-square statistic,independent_peer_review_validation_v2
